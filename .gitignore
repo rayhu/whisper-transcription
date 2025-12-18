@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Audio files (keep structure, ignore content)
+audio/input/*
+audio/processed/*
+!audio/input/.gitkeep
+!audio/processed/.gitkeep
+
+# Transcriptions (optional - uncomment if you don't want to track transcriptions)
+# transcriptions/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model cache (Whisper models are downloaded automatically)
+.cache/
+
+# uv
+.venv/
+# uv.lock  # Uncomment if you want to track lock file (optional)
+
+# Logs
+*.log
+

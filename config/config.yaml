@@ -1,0 +1,39 @@
+# Whisper Transcription Service Configuration
+
+# Model Configuration
+model:
+  size: null  # null = auto-detect, options: tiny, base, small, medium, large-v2, large-v3
+  device: null  # null = auto-detect, options: cuda, mps, cpu
+  language: null  # null = auto-detect, e.g., 'en', 'zh', 'ja'
+  task: transcribe  # 'transcribe' or 'translate'
+
+# Transcription Settings
+transcription:
+  output_formats:
+    - txt
+    - json
+    # - srt  # Uncomment for subtitle formats
+    # - vtt
+  move_after_processing: false  # Move processed files to audio/processed/
+  batch_processing: true  # Process all files in audio/input/ automatically
+
+# Advanced Whisper Parameters
+whisper:
+  temperature: 0.0  # Sampling temperature (0.0 = deterministic)
+  beam_size: 5  # Beam size for beam search
+  best_of: 5  # Number of candidates to consider
+  patience: 1.0  # Patience for beam search
+  length_penalty: null  # Length penalty
+  suppress_tokens: "-1"  # Tokens to suppress
+  initial_prompt: null  # Initial prompt for context
+  condition_on_previous_text: true  # Use previous text as context
+  compression_ratio_threshold: 2.4  # Compression ratio threshold
+  logprob_threshold: -1.0  # Log probability threshold
+  no_speech_threshold: 0.6  # No speech threshold
+
+# Paths (relative to project root)
+paths:
+  audio_input: "audio/input"
+  audio_processed: "audio/processed"
+  transcriptions: "transcriptions"
+
