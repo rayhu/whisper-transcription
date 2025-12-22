@@ -61,7 +61,7 @@ whisper/
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # 2. Install project (creates .venv automatically)
-cd /Users/ray/play/whisper
+cd whisper-transcription
 uv pip install -e ".[jupyter]"
 
 # 3. Activate environment
